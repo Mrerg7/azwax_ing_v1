@@ -12,7 +12,7 @@ const {
   title = 'azwax.ing | Premium Domain for Sale | Desert Rich',
   description = 'azwax.ing is available now — a short, geo-aligned .ing domain for professional waxing across Arizona. Price on request. Inquire at sales@desertrich.com.',
   path = '/',
-  noindex = false,
+  noindex = false
 } = Astro.props;
 
 const siteUrl = 'https://azwax.ing';
@@ -30,14 +30,14 @@ const structuredData = {
       name: 'azwax.ing',
       description,
       inLanguage: 'en-US',
-      publisher: { '@id': `${siteUrl}/#org` },
+      publisher: { '@id': `${siteUrl}/#org` }
     },
     {
       '@type': 'Organization',
       '@id': `${siteUrl}/#org`,
       name: 'Desert Rich',
       email: contactEmail,
-      url: siteUrl,
+      url: siteUrl
     },
     {
       '@type': 'WebPage',
@@ -47,34 +47,25 @@ const structuredData = {
       description,
       isPartOf: { '@id': `${siteUrl}/#website` },
       inLanguage: 'en-US',
-      about: { '@id': `${siteUrl}/#domain` },
+      about: { '@id': `${siteUrl}/#domain` }
     },
     {
-      '@type': 'Product',
+      "@type": "Thing",
       '@id': `${siteUrl}/#domain`,
       name: 'azwax.ing',
       category: 'Premium domain name',
       description:
         'Short .ing domain combining Arizona geography with the waxing keyword. Offered for acquisition to a qualified buyer.',
-      url: siteUrl,
-      brand: { '@type': 'Brand', name: 'azwax.ing' },
-      offers: {
-        '@type': 'Offer',
-        url: `${siteUrl}/#acquire`,
-        availability: 'https://schema.org/InStock',
-        priceCurrency: 'USD',
-        description: 'Price provided on qualified inquiry. Transfer settled by escrow.',
-        seller: { '@id': `${siteUrl}/#org` },
-      },
-    },
-  ],
+      url: siteUrl
+    }
+  ]
 };
 
 const nav = [
   { href: '/#why', label: 'Why this name' },
   { href: '/#market', label: 'The market' },
   { href: '/#uses', label: 'Uses' },
-  { href: '/guide/', label: 'Buyer guide' },
+  { href: '/guide/', label: 'Buyer guide' }
 ];
 ---
 
