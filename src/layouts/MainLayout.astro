@@ -109,7 +109,9 @@ const nav = [
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   </head>
   <body class="bg-desert-sand text-desert-charcoal font-sans antialiased">
@@ -168,7 +170,7 @@ const nav = [
             </p>
           </div>
           <div class="flex flex-col gap-2 text-sm">
-            <a class="min-h-12 font-medium underline-offset-4 hover:underline" href={`mailto:${contactEmail}?subject=${encodeURIComponent('Acquisition Inquiry — azwax.ing')}`}>
+            <a class="min-h-12 font-medium underline-offset-4 hover:underline" href={`mailto:${contactEmail}?subject=${encodeURIComponent('Acquisition Inquiry — azwax.ing')}`}><img src="/images/desertrich-mark.webp" alt="" width="28" height="28" loading="lazy" decoding="async" aria-hidden="true" style="width:28px;height:28px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:0.45rem;box-shadow:0 0 0 1px rgba(244,200,92,0.35);flex-shrink:0;" />
               {contactEmail}
             </a>
             <a href="/guide/" class="text-desert-sage hover:text-desert-charcoal">How acquisition works</a>
